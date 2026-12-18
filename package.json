@@ -1,0 +1,14 @@
+{
+  "name": "duolingo-chess-streak",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Daily one-game Duolingo chess bot match via a real Chrome profile (Windows).",
+  "scripts": {
+    "login": "node login.mjs",
+    "discover": "node discover.mjs",
+    "play": "node chess-daily.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.63.0"
+  }
+}

@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# runtime data — NEVER commit these
+profile/
+state/
+logs/
+archive/
+
+# screenshots / dumps / logs
+*.png
+*.jpg
+*.jpeg
+*.log
+*.jsonl
+discover.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
