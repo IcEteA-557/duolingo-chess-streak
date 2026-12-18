@@ -28,7 +28,7 @@
 ## 快速开始
 
 ```powershell
-git clone https://github.com/<your-name>/duolingo-chess-streak.git
+git clone https://github.com/IcEteA-557/duolingo-chess-streak.git
 cd duolingo-chess-streak
 npm install
 
